@@ -1,5 +1,5 @@
 {
- "dernier_envoi": "2026-12-02",
+ "dernier_envoi": "2026-12-03",
  "historique": [
   {
    "date": "2026-10-07",
@@ -234,6 +234,12 @@
    "societes": 2389,
    "abonnes": 1,
    "emails": 1
+  },
+  {
+   "date": "2026-12-03",
+   "societes": 1034,
+   "abonnes": 1,
+   "emails": 0
   }
  ]
 }
